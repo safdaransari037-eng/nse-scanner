@@ -3,5 +3,5 @@ pandas
 numpy
 requests
 yfinance
-beautifulsoup4
 lxml
+plotly
